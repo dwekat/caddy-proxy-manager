@@ -1,5 +1,11 @@
 # caddy-proxy-manager
 
+## 4.0.5
+
+### Patch Changes
+
+- caddy-proxy-manager 4.0.5 raises the minimum versions of chalk to 6.0.1, commander to 15.1.0 and js-yaml to 4.3.3, with no API changes.
+
 ## 4.0.4
 
 ### Patch Changes
